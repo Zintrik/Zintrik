@@ -1,80 +1,108 @@
 <p align="center">
-  <img src="./banner.svg" alt="Zintrik Developer Indonesia" width="100%" />
+  <img src="./banner.svg" alt="ZINTRIK — Cyber Security &amp; Developer" width="100%" />
 </p>
 
-<h1 align="center">Halo, saya Zintrik 👋</h1>
-
-<p align="center">
-  <b>Pengembang Web, AI, Bot &amp; APK dari Indonesia</b><br/>
-  Suka membangun aplikasi nyata, belajar cyber security, dan mengubah ide jadi produk yang bisa dipakai.
-</p>
+<h1 align="center">⚡ ZINTRIK ⚡</h1>
 
 <p align="center">
-  <a href="https://portofolio-zintrik.vercel.app"><img src="https://img.shields.io/badge/Portofolio-0B1E4B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portofolio"/></a>
-  <a href="https://www.instagram.com/zintrikdeveloper/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://www.tiktok.com/@zintrik.developer"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
-  <a href="https://lapakkarya.vercel.app"><img src="https://img.shields.io/badge/LapakKarya-FACC15?style=for-the-badge&logoColor=black" alt="LapakKarya"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=00FF9C&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=whoami+%3E+ZINTRIK;Cyber+Security+Enthusiast;Web+%E2%80%A2+AI+%E2%80%A2+Bot+%E2%80%A2+APK;build+%7C+learn+%7C+ship+%7C+repeat" alt="ZINTRIK — Cyber Security Enthusiast" />
 </p>
+
+<p align="center">
+  <a href="https://portofolio-zintrik.vercel.app"><img src="https://img.shields.io/badge/Portofolio-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=00FF9C" alt="Portofolio" /></a>
+  <a href="https://www.instagram.com/zintrikdeveloper/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&amp;logo=instagram&amp;logoColor=E4405F" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@zintrikdeveloper"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
+  <a href="https://lapakkarya.vercel.app"><img src="https://img.shields.io/badge/LapakKarya-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=FACC15" alt="LapakKarya" /></a>
+</p>
+
+```bash
+$ whoami
+> Zintrik — developer muda dari Indonesia
+
+$ cat zintrik.conf
+ROLE      = "Web, AI, Bot & APK Developer"
+FOCUS     = "Cyber Security & Secure Coding"
+MISSION   = "Build useful products, learn how systems break, then make them stronger"
+STATUS    = "[ ONLINE ] learning, building, shipping"
+```
 
 ---
 
-## Tentang Saya
+## 🛡️ Cyber Security Focus
 
-- 🇮🇩 Developer muda dari **Indonesia**
-- 💻 Fokus: **Web, AI, Bot, APK, dan Cyber Security**
-- 🛡️ Tertarik pada keamanan web dan responsible disclosure
-- 🚀 Prinsip: **build, learn, ship, repeat**
+> *Think like an attacker. Build like a defender.*
 
-## Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
-</p>
-
-## Project Pilihan
-
-| Project | Deskripsi | Live |
+| Area | Sedang dipelajari | Tujuan |
 |---|---|---|
-| **Zxv Chat** | Aplikasi chat online dengan status, grup, komunitas, saluran, panggilan, Premium, centang biru, dan Zxv AI. | [Buka](https://zxvchat.vercel.app) |
-| **LapakKarya** | Toko digital Zintrik Developer Indonesia untuk jasa web, APK, Prompt AI, dan request gratis. | [Buka](https://lapakkarya.vercel.app) |
-| **ZintrikBot** | Web order dan informasi bot WhatsApp dengan AI penjawab. | [Buka](https://zintrikbot.vercel.app) |
-| **Request APK/Web Gratis** | Form request APK atau web gratis untuk penonton. | [Buka](https://request-apk-zintrik.vercel.app) |
-| **LogiKode** | Web belajar coding dengan XP, streak, kuis, dan playground JavaScript. | [Buka](https://logikode.vercel.app) |
-| **TagihRapi** | Dashboard invoice dan tagihan yang rapi. | [Buka](https://tagihrapi.vercel.app) |
+| 🌐 **Web Security** | OWASP Top 10, XSS, SQL Injection, autentikasi & otorisasi | Membangun web yang aman sejak baris kode pertama |
+| 🔎 **Recon & OSINT** | Pengumpulan informasi dari sumber publik secara etis | Memahami permukaan serangan sebelum orang lain menemukannya |
+| 🐧 **Linux & Networking** | Terminal, permission, proses, dasar TCP/IP & DNS | Nyaman bekerja di lingkungan server dan lab |
+| 🔐 **Secure Coding** | Validasi input, hashing, manajemen secret, rate limiting | Menutup celah sebelum jadi insiden |
+| 📩 **Responsible Disclosure** | Pelaporan celah secara bertanggung jawab | Membantu pemilik sistem memperbaikinya dengan aman |
 
-> Pin 6 repository terbaik di profil GitHub agar project di atas tampil seperti developer profesional.
-
-## GitHub Stats
-
-<!-- Ganti YOUR_USERNAME dengan username GitHub kamu -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-## Sedang Dibangun
-
-- 💬 **Zxv Chat** — chat, AI, komunitas, dan panggilan
-- 🛒 **LapakKarya** — toko digital dan jasa pembuatan web/APK
-- 🤖 **AI & Bot** — asisten dan automasi yang berguna
-- 🛡️ **Cyber Security Tools** — tools defensif untuk memeriksa keamanan web sendiri/berizin
+> ⚠️ Semua eksperimen keamanan dilakukan di sistem sendiri, lab, atau dengan izin pemiliknya. **Ethical hacking only.**
 
 ---
 
+## ⚔️ Arsenal
+
 <p align="center">
-  <b>Zintrik Developer Indonesia</b><br/>
-  Web • AI • Bot • APK
+  <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&amp;logo=css3&amp;logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=5FA04E" alt="Node.js" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=007ACC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+</p>
+
+---
+
+## 🚀 Project Pilihan
+
+| Project | Deskripsi | Status |
+|---|---|---|
+| 🛒 [**LapakKarya**](https://lapakkarya.vercel.app) | Marketplace karya & jasa digital | 🟢 Live |
+| 🌐 [**Portofolio Zintrik**](https://portofolio-zintrik.vercel.app) | Website portofolio pribadi | 🟢 Live |
+| 🧰 **Zintrik Tools** | Kumpulan tools web serbaguna | 🔨 Building |
+| 🤖 **WhatsApp Bot** | Bot otomatisasi & hiburan | 🔨 Building |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Zintrik&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;icon_color=00FF9C&amp;text_color=C9D1D9" alt="GitHub Stats Zintrik" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zintrik&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;text_color=C9D1D9" alt="Top Languages Zintrik" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Zintrik&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=00FF9C&amp;fire=00FF9C&amp;currStreakLabel=00FF9C" alt="GitHub Streak Zintrik" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zintrik&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=0D1117&amp;color=00FF9C&amp;line=00FF9C&amp;point=FFFFFF" alt="GitHub Activity Graph Zintrik" width="100%" />
+</p>
+
+---
+
+```javascript
+while (alive) {
+  learn();
+  build();
+  secure();
+  ship();
+  repeat();
+}
+```
+
+<p align="center">
+  <sub>⚡ <b>ZINTRIK</b> — build · learn · secure · ship · repeat ⚡</sub>
 </p>
