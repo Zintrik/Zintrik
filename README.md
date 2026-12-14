@@ -106,7 +106,8 @@ root@zintrik:~# ./run --mode=hacker --target=self-improvement
 ---
 
 ```console
-root@zintrik:~# learn; build; secure; ship; repeat
+root@zintrik:~# learn; build;
+secure; ship; repeat
 ```
 
 <p align="center">
