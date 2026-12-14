@@ -20,9 +20,8 @@
 
 ## Tentang Saya
 
-- 🇮🇩 Developer muda dari **Jawa Barat, Indonesia**
+- 🇮🇩 Developer muda dari **Indonesia**
 - 💻 Fokus: **Web, AI, Bot, APK, dan Cyber Security**
-- 🎓 Belajar dan berkembang di **SMPN 37 Bandung**
 - 🛡️ Tertarik pada keamanan web dan responsible disclosure
 - 🚀 Prinsip: **build, learn, ship, repeat**
 
