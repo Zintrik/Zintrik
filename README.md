@@ -1,108 +1,116 @@
 <p align="center">
-  <img src="./banner.svg" alt="ZINTRIK — Cyber Security &amp; Developer" width="100%" />
+  <img src="./banner.svg" alt="ZINTRIK - CYBER SECURITY" width="100%" />
 </p>
 
-<h1 align="center">⚡ ZINTRIK ⚡</h1>
+<h1 align="center"><code>root@zintrik:~# ./whoami</code></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=00FF9C&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=whoami+%3E+ZINTRIK;Cyber+Security+Enthusiast;Web+%E2%80%A2+AI+%E2%80%A2+Bot+%E2%80%A2+APK;build+%7C+learn+%7C+ship+%7C+repeat" alt="ZINTRIK — Cyber Security Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=22&amp;duration=2400&amp;pause=800&amp;color=00FF41&amp;background=010402&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=%3E+ZINTRIK+%2F%2F+CYBER+SECURITY;%3E+WEB+%7C+AI+%7C+BOT+%7C+APK;%3E+THINK+LIKE+AN+ATTACKER;%3E+BUILD+LIKE+A+DEFENDER" alt="ZINTRIK - CYBER SECURITY" />
 </p>
 
 <p align="center">
-  <a href="https://portofolio-zintrik.vercel.app"><img src="https://img.shields.io/badge/Portofolio-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=00FF9C" alt="Portofolio" /></a>
-  <a href="https://www.instagram.com/zintrikdeveloper/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&amp;logo=instagram&amp;logoColor=E4405F" alt="Instagram" /></a>
-  <a href="https://www.tiktok.com/@zintrikdeveloper"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
-  <a href="https://lapakkarya.vercel.app"><img src="https://img.shields.io/badge/LapakKarya-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=FACC15" alt="LapakKarya" /></a>
+  <a href="https://portofolio-zintrik.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-010402?style=for-the-badge&amp;logo=vercel&amp;logoColor=00FF41" alt="Portfolio" /></a>
+  <a href="https://www.instagram.com/zintrikdeveloper/"><img src="https://img.shields.io/badge/INSTAGRAM-010402?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF003C" alt="Instagram" /></a>
+  <a href="https://www.tiktok.com/@zintrikdeveloper"><img src="https://img.shields.io/badge/TIKTOK-010402?style=for-the-badge&amp;logo=tiktok&amp;logoColor=FFFFFF" alt="TikTok" /></a>
+  <a href="https://lapakkarya.vercel.app"><img src="https://img.shields.io/badge/LAPAKKARYA-010402?style=for-the-badge&amp;logo=vercel&amp;logoColor=F5D90A" alt="LapakKarya" /></a>
 </p>
 
-```bash
-$ whoami
-> Zintrik — developer muda dari Indonesia
+```console
+root@zintrik:~# cat /etc/zintrik.conf
 
-$ cat zintrik.conf
-ROLE      = "Web, AI, Bot & APK Developer"
-FOCUS     = "Cyber Security & Secure Coding"
-MISSION   = "Build useful products, learn how systems break, then make them stronger"
-STATUS    = "[ ONLINE ] learning, building, shipping"
+  ALIAS     : ZINTRIK
+  ORIGIN    : INDONESIA
+  ROLE      : WEB / AI / BOT / APK DEVELOPER
+  FOCUS     : CYBER SECURITY + SECURE CODING
+  MISSION   : FIND THE WEAKNESS. PATCH IT. SHIP IT STRONGER.
+  STATUS    : [ ONLINE ]
+  ETHICS    : [ LOCKED ON ]
+
+root@zintrik:~# ./run --mode=hacker --target=self-improvement
+[ OK ] recon complete
+[ OK ] build in progress
+[ OK ] defenses active
 ```
 
 ---
 
-## 🛡️ Cyber Security Focus
+## `[ 0x01 ] // CYBER SECURITY`
 
-> *Think like an attacker. Build like a defender.*
+> **Think like an attacker. Build like a defender.**
 
-| Area | Sedang dipelajari | Tujuan |
+| VECTOR | OPERATION | OBJECTIVE |
 |---|---|---|
-| 🌐 **Web Security** | OWASP Top 10, XSS, SQL Injection, autentikasi & otorisasi | Membangun web yang aman sejak baris kode pertama |
-| 🔎 **Recon & OSINT** | Pengumpulan informasi dari sumber publik secara etis | Memahami permukaan serangan sebelum orang lain menemukannya |
-| 🐧 **Linux & Networking** | Terminal, permission, proses, dasar TCP/IP & DNS | Nyaman bekerja di lingkungan server dan lab |
-| 🔐 **Secure Coding** | Validasi input, hashing, manajemen secret, rate limiting | Menutup celah sebelum jadi insiden |
-| 📩 **Responsible Disclosure** | Pelaporan celah secara bertanggung jawab | Membantu pemilik sistem memperbaikinya dengan aman |
+| **WEB SECURITY** | OWASP Top 10, XSS, SQL injection, auth bypass | Tutup celah sebelum dieksploitasi |
+| **RECON + OSINT** | Pemetaan permukaan serangan dari sumber publik | Kenali target sebelum bergerak |
+| **LINUX + NETWORK** | Terminal, permission, proses, TCP/IP, DNS | Kuasai medan operasi |
+| **SECURE CODING** | Validasi input, hashing, secret management, rate limiting | Bangun sistem yang sulit ditembus |
+| **DISCLOSURE** | Pelaporan celah secara bertanggung jawab | Perbaiki, bukan merusak |
 
-> ⚠️ Semua eksperimen keamanan dilakukan di sistem sendiri, lab, atau dengan izin pemiliknya. **Ethical hacking only.**
-
----
-
-## ⚔️ Arsenal
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&amp;logo=css3&amp;logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=5FA04E" alt="Node.js" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=007ACC" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
-</p>
+```diff
+- unauthorized access
+- data theft
+- destructive testing
++ own systems only
++ lab environments
++ explicit permission
++ responsible disclosure
+```
 
 ---
 
-## 🚀 Project Pilihan
+## `[ 0x02 ] // ARSENAL`
 
-| Project | Deskripsi | Status |
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-010402?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-010402?style=for-the-badge&amp;logo=css3&amp;logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-010402?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-010402?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PYTHON-010402?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/NODE.JS-010402?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=5FA04E" alt="Node.js" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LINUX-010402?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/GIT-010402?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GITHUB-010402?style=for-the-badge&amp;logo=github&amp;logoColor=FFFFFF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_CODE-010402?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=007ACC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/VERCEL-010402?style=for-the-badge&amp;logo=vercel&amp;logoColor=FFFFFF" alt="Vercel" />
+</p>
+
+---
+
+## `[ 0x03 ] // DEPLOYED SYSTEMS`
+
+| SYSTEM | FUNCTION | STATUS |
 |---|---|---|
-| 🛒 [**LapakKarya**](https://lapakkarya.vercel.app) | Marketplace karya & jasa digital | 🟢 Live |
-| 🌐 [**Portofolio Zintrik**](https://portofolio-zintrik.vercel.app) | Website portofolio pribadi | 🟢 Live |
-| 🧰 **Zintrik Tools** | Kumpulan tools web serbaguna | 🔨 Building |
-| 🤖 **WhatsApp Bot** | Bot otomatisasi & hiburan | 🔨 Building |
+| **[LAPAKKARYA](https://lapakkarya.vercel.app)** | Marketplace karya dan jasa digital | `[ LIVE ]` |
+| **[PORTFOLIO](https://portofolio-zintrik.vercel.app)** | Markas digital Zintrik | `[ LIVE ]` |
+| **ZINTRIK TOOLS** | Kumpulan tools web serbaguna | `[ BUILDING ]` |
+| **WHATSAPP BOT** | Otomatisasi dan sistem bot | `[ BUILDING ]` |
 
 ---
 
-## 📊 GitHub Stats
+## `[ 0x04 ] // TELEMETRY`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zintrik&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;icon_color=00FF9C&amp;text_color=C9D1D9" alt="GitHub Stats Zintrik" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zintrik&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;text_color=C9D1D9" alt="Top Languages Zintrik" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Zintrik&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=010402&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=C9D1D9" alt="GitHub Stats Zintrik" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zintrik&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=010402&amp;title_color=00FF41&amp;text_color=C9D1D9" alt="Top Languages Zintrik" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Zintrik&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=00FF9C&amp;fire=00FF9C&amp;currStreakLabel=00FF9C" alt="GitHub Streak Zintrik" />
+  <img src="https://streak-stats.demolab.com?user=Zintrik&amp;theme=tokyonight&amp;hide_border=true&amp;background=010402&amp;ring=00FF41&amp;fire=FF003C&amp;currStreakLabel=00FF41" alt="GitHub Streak Zintrik" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zintrik&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=0D1117&amp;color=00FF9C&amp;line=00FF9C&amp;point=FFFFFF" alt="GitHub Activity Graph Zintrik" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zintrik&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=010402&amp;color=00FF41&amp;line=00FF41&amp;point=FF003C" alt="GitHub Activity Graph Zintrik" width="100%" />
 </p>
 
 ---
 
-```javascript
-while (alive) {
-  learn();
-  build();
-  secure();
-  ship();
-  repeat();
-}
+```console
+root@zintrik:~# while true; do learn; build; secure; ship; done
 ```
 
 <p align="center">
-  <sub>⚡ <b>ZINTRIK</b> — build · learn · secure · ship · repeat ⚡</sub>
+  <code>[ ZINTRIK // NO NOISE. JUST CODE. ]</code>
 </p>
