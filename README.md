@@ -96,21 +96,17 @@ root@zintrik:~# ./run --mode=hacker --target=self-improvement
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Zintrik&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=010402&amp;title_color=00FF41&amp;icon_color=00FF41&amp;text_color=C9D1D9" alt="GitHub Stats Zintrik" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zintrik&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=010402&amp;title_color=00FF41&amp;text_color=C9D1D9" alt="Top Languages Zintrik" />
+
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Zintrik&amp;theme=tokyonight&amp;hide_border=true&amp;background=010402&amp;ring=00FF41&amp;fire=FF003C&amp;currStreakLabel=00FF41" alt="GitHub Streak Zintrik" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zintrik&amp;theme=tokyo-night&amp;hide_border=true&amp;bg_color=010402&amp;color=00FF41&amp;line=00FF41&amp;point=FF003C" alt="GitHub Activity Graph Zintrik" width="100%" />
-</p>
-
 ---
 
 ```console
-root@zintrik:~# while true; do learn; build; secure; ship; done
+root@zintrik:~# learn; build; secure; ship; repeat
 ```
 
 <p align="center">
