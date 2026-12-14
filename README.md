@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://zxvchat.vercel.app"><img src="https://img.shields.io/badge/ZXV_CHAT-010402?style=for-the-badge&amp;logo=vercel&amp;logoColor=00FF41" alt="Zxv Chat" /></a>
   <a href="https://portofolio-zintrik.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-010402?style=for-the-badge&amp;logo=vercel&amp;logoColor=00FF41" alt="Portfolio" /></a>
   <a href="https://www.instagram.com/zintrikdeveloper/"><img src="https://img.shields.io/badge/INSTAGRAM-010402?style=for-the-badge&amp;logo=instagram&amp;logoColor=FF003C" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@zintrikdeveloper"><img src="https://img.shields.io/badge/TIKTOK-010402?style=for-the-badge&amp;logo=tiktok&amp;logoColor=FFFFFF" alt="TikTok" /></a>
@@ -83,6 +84,7 @@ root@zintrik:~# ./run --mode=hacker --target=self-improvement
 
 | SYSTEM | FUNCTION | STATUS |
 |---|---|---|
+| **[ZXV CHAT](https://zxvchat.vercel.app)** | Aplikasi chat, grup, saluran, dan telepon | `[ LIVE ]` |
 | **[LAPAKKARYA](https://lapakkarya.vercel.app)** | Marketplace karya dan jasa digital | `[ LIVE ]` |
 | **[PORTFOLIO](https://portofolio-zintrik.vercel.app)** | Markas digital Zintrik | `[ LIVE ]` |
 | **ZINTRIK TOOLS** | Kumpulan tools web serbaguna | `[ BUILDING ]` |
